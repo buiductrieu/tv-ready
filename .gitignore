@@ -1,0 +1,105 @@
+# Local documentation and tests
+/docs/
+/test/
+
+# Environment and credentials
+.env
+.env.*
+!.env.example
+.envrc
+secrets/
+credentials/
+.npmrc.local
+*.local
+*.pem
+*.key
+*.secret
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.kdbx
+id_rsa*
+id_ed25519*
+.netrc
+.git-credentials
+pb_service_password
+session_secret
+
+# Node.js and generated output
+node_modules/
+dist/
+coverage/
+.nyc_output/
+.npm/
+.cache/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# PocketBase runtime and local binaries
+pb_data/
+/pocketbase/pocketbase
+/pocketbase/pocketbase.exe
+*.db
+*.db-*
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+*.dump
+backups/
+
+# Application storage and test output
+data/
+uploads/
+downloads/
+logs/
+test-results/
+playwright-report/
+*.part
+*.part.mp4
+*.hashes
+*.log
+
+# Private video
+*.[mM][pP]4
+*.[mM][kK][vV]
+*.[mM][oO][vV]
+*.[wW][eE][bB][mM]
+*.[aA][vV][iI]
+*.[mM]4[vV]
+
+# Local container overrides
+compose.override.yaml
+compose.override.yml
+docker-compose.override.yaml
+docker-compose.override.yml
+
+# Editor and OS files
+.vscode/
+.vs/
+.idea/
+.zed/
+*.suo
+*.user
+*.swp
+*.swo
+*.stackdump
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.directory
+.Trash-*
+.DS_Store
+
+# Compiled binaries
+*.[eE][xX][eE]
+*.[dD][lL][lL]
+*.so
+*.so.*
+*.dylib
+*.test
+*.out

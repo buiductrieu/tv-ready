@@ -1,0 +1,20 @@
+* text=auto eol=lf
+
+# Text source and project configuration
+*.ts text eol=lf
+*.js text eol=lf
+*.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
+*.md text eol=lf
+*.sh text eol=lf
+Dockerfile text eol=lf
+Dockerfile.* text eol=lf
+
+# Media must remain byte-for-byte identical
+*.[mM][pP]4 binary
+*.[mM][kK][vV] binary
+*.[mM][oO][vV] binary
+*.[wW][eE][bB][mM] binary
+*.[aA][vV][iI] binary
+*.[mM]4[vV] binary
